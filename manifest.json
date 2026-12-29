@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "toolpkg_id": "com.operit.voice_ear",
+  "version": "0.1.0",
+  "main": "dist/main.js",
+  "author": "Vael",
+  "display_name": {
+    "zh": "AI的电子耳朵",
+    "en": "AI Voice Ear"
+  },
+  "description": {
+    "zh": "语音输入工具：按住说话、松手结束（最长60秒），录音直接上传到你自己的语音识别接口（OpenAI /v1/audio/transcriptions 兼容），拿到文字后自动发给当前对话的 AI。不经过 Operit 内置 STT。",
+    "en": "Hold-to-talk voice input that uploads audio to your own STT endpoint and sends the transcript to the AI."
+  },
+  "enabled_by_default": true,
+  "subpackages": [
+    {
+      "id": "voice_ear",
+      "entry": "dist/packages/voice_ear.js",
+      "enabled_by_default": true,
+      "display_name": {
+        "zh": "电子耳朵工具",
+        "en": "Voice Ear Tools"
+      },
+      "description": {
+        "zh": "提供 transcribe_file / get_ear_config 工具，可把录音文件发给配置好的识别接口。",
+        "en": "Tools to transcribe an audio file with the configured STT endpoint."
+      }
+    }
+  ],
+  "workflow_templates": [],
+  "workspace_templates": []
+}
